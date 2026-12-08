@@ -1,0 +1,17 @@
+.venv/
+.venv-next/
+.venv-backup/
+__pycache__/
+.pytest_cache/
+tools/exiftool/
+outputs/
+models/
+
+
+# Local datasets, experiments, and credentials
+/data/
+/research/
+/.venv-*/
+/debug.log
+.env
+.env.*
